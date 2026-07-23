@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+<meta charset="utf-8">
+
+<title>研修システム</title>
+
+<style>
+
+html,body{
+    margin:0;
+    width:100%;
+    height:100%;
+}
+
+iframe{
+    width:100%;
+    height:100vh;
+    border:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<iframe id="frame"></iframe>
+
+<script>
+
+const GAS_URL =
+"https://script.google.com/macros/s/AKfycbyOJ5DdXHyUGIweG6DQd2RBLWOWOO5Ih4zfS4X7SajKTnBioXN8S8SDrMH5g6gfZ8_UAw/exec";
+
+document.getElementById("frame").src =
+    GAS_URL + window.location.search;
+
+</script>
+
+</body>
+</html>
